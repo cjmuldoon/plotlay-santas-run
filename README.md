@@ -22,6 +22,7 @@ map in 3D: press Play, or drag the run to any moment.
 |---|---|
 | `data/route_mesh_blocks.csv` | Every mesh block in the route's order: its code, group (state or territory, by clock), homes, the point it is placed at, when it is reached and done, its own midnight and sunrise (seconds from midnight on Norfolk Island, 12:00 UTC on 24 December 2026), the leg to it and the distance round its homes |
 | `data/run_stops.csv` | The 66,601 stops the Plotlay example draws: mesh blocks on their own inside the close-up boxes (inner and middle Sydney, Mount Gambier), elsewhere neighbours grouped up to 600 homes within 2.5 km, with homes, second reached, spread and clock |
+| `data/night_by_minute.csv` | The night minute by minute: homes reached so far, the group (state or territory, by clock) and where the sleigh is |
 | `data/states.csv` | Each group: its clock, homes, and the first and last home's local time |
 | `data/numbers.json` | The headline numbers |
 | `python/santas_run.ipynb` | Works out the checks again from `route_mesh_blocks.csv`: no home before its midnight or after its sunrise, the pace, the distance and the speed |
