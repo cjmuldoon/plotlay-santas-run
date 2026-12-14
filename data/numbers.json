@@ -1,0 +1,454 @@
+{
+ "night": {
+  "start_utc": "2026-12-24T12:00:00Z",
+  "end_utc": "2026-12-24T20:01:07.318Z",
+  "hours": 8.02,
+  "moving_hours": 7.02,
+  "waited_s": 3597
+ },
+ "homes": 10866186,
+ "persons": 25255438,
+ "mesh_blocks": 275130,
+ "rate": {
+  "homes_per_second": 430,
+  "minimum": 429.7,
+  "homes_per_minute": 25800,
+  "ms_per_home": 2.33,
+  "tightest": {
+   "sa2": "Grant",
+   "group": "South Australia",
+   "spare_s": 15,
+   "sunrise_local": "05:42"
+  }
+ },
+ "distance": {
+  "km": 927704,
+  "between_km": 373403,
+  "within_km": 554301,
+  "m_per_home": 85.4,
+  "longest_leg": {
+   "km": 3442,
+   "from": "Gulf (NT)",
+   "to": "Christmas Island (CX)"
+  },
+  "hops_over_50km": {
+   "n": 866,
+   "km": 103219
+  }
+ },
+ "speed": {
+  "km_s": 36.71,
+  "km_h": 132161
+ },
+ "segments": [
+  {
+   "seg": "NF",
+   "mbs": 25,
+   "homes": 1239,
+   "km_within_seg": 38,
+   "first": {
+    "lat": -29.039612,
+    "lng": 167.987128,
+    "sa2": "Norfolk Island"
+   },
+   "last": {
+    "lat": -29.05427,
+    "lng": 167.943595,
+    "sa2": "Norfolk Island"
+   }
+  },
+  {
+   "seg": "LH",
+   "mbs": 2,
+   "homes": 251,
+   "km_within_seg": 3,
+   "first": {
+    "lat": -31.527696,
+    "lng": 159.072892,
+    "sa2": "Lord Howe Island"
+   },
+   "last": {
+    "lat": -31.55064,
+    "lng": 159.078534,
+    "sa2": "Lord Howe Island"
+   }
+  },
+  {
+   "seg": "NSW+ACT+JBT",
+   "mbs": 89128,
+   "homes": 3539241,
+   "km_within_seg": 99281,
+   "first": {
+    "lat": -33.869302,
+    "lng": 151.20897,
+    "sa2": "Sydney (North) - Millers Point"
+   },
+   "last": {
+    "lat": -33.255651,
+    "lng": 146.969357,
+    "sa2": "Condobolin"
+   }
+  },
+  {
+   "seg": "QLD",
+   "mbs": 54998,
+   "homes": 2193383,
+   "km_within_seg": 83593,
+   "first": {
+    "lat": -28.972798,
+    "lng": 147.793321,
+    "sa2": "Balonne"
+   },
+   "last": {
+    "lat": -27.247915,
+    "lng": 145.978606,
+    "sa2": "Far South West"
+   }
+  },
+  {
+   "seg": "TAS",
+   "mbs": 6844,
+   "homes": 259149,
+   "km_within_seg": 12016,
+   "first": {
+    "lat": -39.611208,
+    "lng": 143.988198,
+    "sa2": "King Island"
+   },
+   "last": {
+    "lat": -43.647336,
+    "lng": 146.278162,
+    "sa2": "Wilderness - East"
+   }
+  },
+  {
+   "seg": "VIC",
+   "mbs": 70363,
+   "homes": 2809017,
+   "km_within_seg": 58996,
+   "first": {
+    "lat": -38.957203,
+    "lng": 146.351368,
+    "sa2": "Wilsons Promontory"
+   },
+   "last": {
+    "lat": -34.800256,
+    "lng": 141.508617,
+    "sa2": "Mildura Surrounds"
+   }
+  },
+  {
+   "seg": "SA+BH",
+   "mbs": 22564,
+   "homes": 817343,
+   "km_within_seg": 37011,
+   "first": {
+    "lat": -34.768282,
+    "lng": 140.88794,
+    "sa2": "Loxton Surrounds"
+   },
+   "last": {
+    "lat": -31.508316,
+    "lng": 129.956338,
+    "sa2": "West Coast (SA)"
+   }
+  },
+  {
+   "seg": "WA",
+   "mbs": 28905,
+   "homes": 1149400,
+   "km_within_seg": 55660,
+   "first": {
+    "lat": -31.678014,
+    "lng": 128.88593,
+    "sa2": "Kambalda - Coolgardie - Norseman"
+   },
+   "last": {
+    "lat": -29.340736,
+    "lng": 127.099977,
+    "sa2": "Leinster - Leonora"
+   }
+  },
+  {
+   "seg": "NT",
+   "mbs": 2290,
+   "homes": 96325,
+   "km_within_seg": 17611,
+   "first": {
+    "lat": -24.877197,
+    "lng": 129.096289,
+    "sa2": "Petermann - Simpson"
+   },
+   "last": {
+    "lat": -15.715059,
+    "lng": 137.031274,
+    "sa2": "Gulf"
+   }
+  },
+  {
+   "seg": "CX",
+   "mbs": 9,
+   "homes": 636,
+   "km_within_seg": 19,
+   "first": {
+    "lat": -10.425592,
+    "lng": 105.68396,
+    "sa2": "Christmas Island"
+   },
+   "last": {
+    "lat": -10.467991,
+    "lng": 105.571867,
+    "sa2": "Christmas Island"
+   }
+  },
+  {
+   "seg": "CC",
+   "mbs": 2,
+   "homes": 202,
+   "km_within_seg": 9,
+   "first": {
+    "lat": -12.115271,
+    "lng": 96.895216,
+    "sa2": "Cocos (Keeling) Islands"
+   },
+   "last": {
+    "lat": -12.170966,
+    "lng": 96.830321,
+    "sa2": "Cocos (Keeling) Islands"
+   }
+  }
+ ],
+ "groups": [
+  {
+   "key": "NF",
+   "name": "Norfolk Island",
+   "utc": 720,
+   "homes": 1239,
+   "mesh_blocks": 25,
+   "midnight_utc": "2026-12-24T12:00:00Z",
+   "first_utc": "2026-12-24T12:00:00Z",
+   "last_utc": "2026-12-24T12:00:02.881Z",
+   "first_local": "00:00",
+   "last_local": "00:00"
+  },
+  {
+   "key": "LH",
+   "name": "Lord Howe Island",
+   "utc": 660,
+   "homes": 251,
+   "mesh_blocks": 2,
+   "midnight_utc": "2026-12-24T13:00:00Z",
+   "first_utc": "2026-12-24T13:00:00Z",
+   "last_utc": "2026-12-24T13:00:00.583Z",
+   "first_local": "00:00",
+   "last_local": "00:00"
+  },
+  {
+   "key": "NSW",
+   "name": "New South Wales",
+   "utc": 660,
+   "homes": 3352057,
+   "mesh_blocks": 84820,
+   "midnight_utc": "2026-12-24T13:00:00Z",
+   "first_utc": "2026-12-24T13:00:00.583Z",
+   "last_utc": "2026-12-24T15:17:11.376Z",
+   "first_local": "00:00",
+   "last_local": "02:17"
+  },
+  {
+   "key": "ACT",
+   "name": "Australian Capital Territory",
+   "utc": 660,
+   "homes": 187063,
+   "mesh_blocks": 4304,
+   "midnight_utc": "2026-12-24T13:00:00Z",
+   "first_utc": "2026-12-24T14:14:27.911Z",
+   "last_utc": "2026-12-24T15:16:35.900Z",
+   "first_local": "01:14",
+   "last_local": "02:16"
+  },
+  {
+   "key": "JBT",
+   "name": "Jervis Bay Territory",
+   "utc": 660,
+   "homes": 121,
+   "mesh_blocks": 4,
+   "midnight_utc": "2026-12-24T13:00:00Z",
+   "first_utc": "2026-12-24T15:17:03.183Z",
+   "last_utc": "2026-12-24T15:17:04.213Z",
+   "first_local": "02:17",
+   "last_local": "02:17"
+  },
+  {
+   "key": "VIC",
+   "name": "Victoria",
+   "utc": 660,
+   "homes": 2809017,
+   "mesh_blocks": 70363,
+   "midnight_utc": "2026-12-24T13:00:00Z",
+   "first_utc": "2026-12-24T16:52:14.939Z",
+   "last_utc": "2026-12-24T18:41:07.537Z",
+   "first_local": "03:52",
+   "last_local": "05:41"
+  },
+  {
+   "key": "TAS",
+   "name": "Tasmania",
+   "utc": 660,
+   "homes": 259149,
+   "mesh_blocks": 6844,
+   "midnight_utc": "2026-12-24T13:00:00Z",
+   "first_utc": "2026-12-24T16:42:12.267Z",
+   "last_utc": "2026-12-24T16:52:14.939Z",
+   "first_local": "03:42",
+   "last_local": "03:52"
+  },
+  {
+   "key": "QLD",
+   "name": "Queensland",
+   "utc": 600,
+   "homes": 2193383,
+   "mesh_blocks": 54998,
+   "midnight_utc": "2026-12-24T14:00:00Z",
+   "first_utc": "2026-12-24T15:17:11.376Z",
+   "last_utc": "2026-12-24T16:42:12.267Z",
+   "first_local": "01:17",
+   "last_local": "02:42"
+  },
+  {
+   "key": "SA",
+   "name": "South Australia",
+   "utc": 630,
+   "homes": 807772,
+   "mesh_blocks": 22284,
+   "midnight_utc": "2026-12-24T13:30:00Z",
+   "first_utc": "2026-12-24T18:41:07.537Z",
+   "last_utc": "2026-12-24T19:12:48.334Z",
+   "first_local": "05:11",
+   "last_local": "05:42"
+  },
+  {
+   "key": "BH",
+   "name": "Broken Hill (NSW, on Adelaide time)",
+   "utc": 630,
+   "homes": 9571,
+   "mesh_blocks": 280,
+   "midnight_utc": "2026-12-24T13:30:00Z",
+   "first_utc": "2026-12-24T19:12:22.860Z",
+   "last_utc": "2026-12-24T19:12:45.118Z",
+   "first_local": "05:42",
+   "last_local": "05:42"
+  },
+  {
+   "key": "NT",
+   "name": "Northern Territory",
+   "utc": 570,
+   "homes": 96325,
+   "mesh_blocks": 2290,
+   "midnight_utc": "2026-12-24T14:30:00Z",
+   "first_utc": "2026-12-24T19:57:21.358Z",
+   "last_utc": "2026-12-24T20:01:05.369Z",
+   "first_local": "05:27",
+   "last_local": "05:31"
+  },
+  {
+   "key": "WA",
+   "name": "Western Australia",
+   "utc": 480,
+   "homes": 1149400,
+   "mesh_blocks": 28905,
+   "midnight_utc": "2026-12-24T16:00:00Z",
+   "first_utc": "2026-12-24T19:12:48.334Z",
+   "last_utc": "2026-12-24T19:57:21.358Z",
+   "first_local": "03:12",
+   "last_local": "03:57"
+  },
+  {
+   "key": "CX",
+   "name": "Christmas Island",
+   "utc": 420,
+   "homes": 636,
+   "mesh_blocks": 9,
+   "midnight_utc": "2026-12-24T17:00:00Z",
+   "first_utc": "2026-12-24T20:01:05.369Z",
+   "last_utc": "2026-12-24T20:01:06.848Z",
+   "first_local": "03:01",
+   "last_local": "03:01"
+  },
+  {
+   "key": "CC",
+   "name": "Cocos (Keeling) Islands",
+   "utc": 390,
+   "homes": 202,
+   "mesh_blocks": 2,
+   "midnight_utc": "2026-12-24T17:30:00Z",
+   "first_utc": "2026-12-24T20:01:06.848Z",
+   "last_utc": "2026-12-24T20:01:07.318Z",
+   "first_local": "02:31",
+   "last_local": "02:31"
+  }
+ ],
+ "capitals": [
+  {
+   "name": "Sydney",
+   "sunrise_local": "05:43",
+   "dark_hours": 5.72,
+   "sunrise_utc": "2026-12-24T18:43:20Z"
+  },
+  {
+   "name": "Melbourne",
+   "sunrise_local": "05:57",
+   "dark_hours": 5.95,
+   "sunrise_utc": "2026-12-24T18:57:05Z"
+  },
+  {
+   "name": "Brisbane",
+   "sunrise_local": "04:51",
+   "dark_hours": 4.87,
+   "sunrise_utc": "2026-12-24T18:51:56Z"
+  },
+  {
+   "name": "Perth",
+   "sunrise_local": "05:09",
+   "dark_hours": 5.16,
+   "sunrise_utc": "2026-12-24T21:09:48Z"
+  },
+  {
+   "name": "Adelaide",
+   "sunrise_local": "06:00",
+   "dark_hours": 6.02,
+   "sunrise_utc": "2026-12-24T19:30:54Z"
+  },
+  {
+   "name": "Hobart",
+   "sunrise_local": "05:30",
+   "dark_hours": 5.51,
+   "sunrise_utc": "2026-12-24T18:30:52Z"
+  },
+  {
+   "name": "Darwin",
+   "sunrise_local": "06:21",
+   "dark_hours": 6.35,
+   "sunrise_utc": "2026-12-24T20:51:10Z"
+  },
+  {
+   "name": "Canberra",
+   "sunrise_local": "05:47",
+   "dark_hours": 5.8,
+   "sunrise_utc": "2026-12-24T18:47:47Z"
+  }
+ ],
+ "order": [
+  "NF",
+  "LH",
+  "NSW+ACT+JBT",
+  "QLD",
+  "TAS",
+  "VIC",
+  "SA+BH",
+  "WA",
+  "NT",
+  "CX",
+  "CC"
+ ]
+}
